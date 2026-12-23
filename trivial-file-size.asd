@@ -7,6 +7,7 @@
   :serial t
   :in-order-to ((test-op (test-op "trivial-file-size/tests")))
   :depends-on ((:feature :sbcl    (:require :sb-posix))
+               (:feature :egcl    (:require :egcl-posix))
                (:feature :allegro (:require "osi"))
                (:feature :cmucl   (:require :unix))
                (:feature :clisp   (:require "syscalls"))
